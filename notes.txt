@@ -1,0 +1,20 @@
+Wrestler
+- ID
+- Name
+- Athleticism
+- Charisma
+- Morale
+- Wins
+- Losses
+- Promotion ID; allow null
+- Gender (enum: Male / Female)
+- Injury Status (enum: variants: healthy = empty, injured = days remaining)
+
+Promotion
+- ID
+- Name
+- Promotion popularity
+
+World
+- List of Wrestler structs
+- List of Promotion structs
